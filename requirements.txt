@@ -1,0 +1,26 @@
+# MacroLens - Python Dependencies
+
+# Web Framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+
+# HTTP + Feeds
+aiohttp>=3.9.0
+feedparser>=6.0.11
+
+# Database
+aiosqlite>=0.20.0
+
+# AI / NLP
+openai>=1.25.0
+anthropic>=0.25.0
+sentence-transformers>=2.7.0
+torch>=2.1.0
+
+# Data Processing
+numpy>=1.26.0
+scikit-learn>=1.4.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.6.0
